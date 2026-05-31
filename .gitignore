@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# 环境变量与密钥
+.env
+.env.*
+
+# 数据与缓存
+data/
+*.parquet
+*.pkl
+*.joblib
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# 回测输出
+output/
+reports/
+*.html
+
+# Optuna
+optuna.db
